@@ -48,7 +48,7 @@
                                 <img src="public/img/portfolio/portfolio-01.jpg" class="border-radius-10" alt="Personalized nutrition success story">
                             </div>
                             <div class="portfolio-overlay">
-                               <h4 class="h5 mb-0 mb-md-2 text-white"><a href="portfolio-details.html" class="text-white portfolio-link">Personalized Nutrition</a></h4>
+                               <h4 class="h5 mb-0 mb-md-2 text-white"><a href="{{ route('personalized-nutrition') }}" class="text-white portfolio-link">Personalized Nutrition</a></h4>
                                <span class="text-white display-30 display-md-29">Balanced meal plans</span>
                             </div>
                         </div>
@@ -59,7 +59,7 @@
                                 <img src="public/img/portfolio/portfolio-02.jpg" class="border-radius-10" alt="Weight loss transformation">
                             </div>
                             <div class="portfolio-overlay">
-                               <h4 class="h5 mb-0 mb-md-2 text-white"><a href="portfolio-details.html" class="text-white portfolio-link">Weight Loss Success</a></h4>
+                               <h4 class="h5 mb-0 mb-md-2 text-white"><a href="{{ route('weight-loss-programs') }}" class="text-white portfolio-link">Weight Loss Success</a></h4>
                                <span class="text-white display-30 display-md-29">Sustainable habits</span>
                             </div>
                         </div> 
@@ -70,7 +70,7 @@
                                 <img src="public/img/portfolio/portfolio-03.jpg" class="border-radius-10" alt="Health and wellness achievement">
                             </div>
                             <div class="portfolio-overlay">
-                               <h4 class="h5 mb-0 mb-md-2 text-white"><a href="portfolio-details.html" class="text-white portfolio-link">Holistic Health</a></h4>
+                               <h4 class="h5 mb-0 mb-md-2 text-white"><a href="{{ route('balance-body-mind') }}" class="text-white portfolio-link">Holistic Health</a></h4>
                                <span class="text-white display-30 display-md-29">Body & mind balance</span> 
                             </div>
                         </div> 
@@ -81,7 +81,7 @@
                                 <img src="public/img/portfolio/portfolio-04.jpg" class="border-radius-10" alt="Fitness performance improvement">
                             </div>
                             <div class="portfolio-overlay">
-                               <h4 class="h5 mb-0 mb-md-2 text-white"><a href="portfolio-details.html" class="text-white portfolio-link">Fitness Performance</a></h4>
+                               <h4 class="h5 mb-0 mb-md-2 text-white"><a href="{{ route('fitness-performance') }}" class="text-white portfolio-link">Fitness Performance</a></h4>
                                <span class="text-white display-30 display-md-29">Strength & endurance</span> 
                             </div>
                         </div> 
@@ -92,7 +92,7 @@
                                     <img src="public/img/portfolio/portfolio-05.jpg" class="border-radius-10" alt="Daily wellness routine success">
                                 </div>
                             <div class="portfolio-overlay">
-                               <h4 class="h5 mb-0 mb-md-2 text-white"><a href="portfolio-details.html" class="text-white portfolio-link">Daily Wellness</a></h4>
+                               <h4 class="h5 mb-0 mb-md-2 text-white"><a href="{{ route('healthy-daily-life') }}" class="text-white portfolio-link">Daily Wellness</a></h4>
                                <span class="text-white display-30 display-md-29">Healthy habits</span>
                             </div>
                         </div> 
@@ -103,7 +103,7 @@
                                 <img src="public/img/portfolio/portfolio-06.jpg" class="border-radius-10" alt="Support and motivation success">
                             </div>
                             <div class="portfolio-overlay">
-                               <h4 class="h5 mb-0 mb-md-2 text-white"><a href="portfolio-details.html" class="text-white portfolio-link">Motivation & Support</a></h4>
+                               <h4 class="h5 mb-0 mb-md-2 text-white"><a href="{{ route('support-motivation') }}" class="text-white portfolio-link">Motivation & Support</a></h4>
                                <span class="text-white display-30 display-md-29">Lasting change</span> 
                             </div>
                         </div> 

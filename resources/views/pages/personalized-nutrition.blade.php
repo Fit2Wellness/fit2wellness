@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Home')
+@section('title', 'Personalized Nutrition')
 
 @section('content')
 <!-- PAGE TITLE
@@ -31,7 +31,7 @@
                     <!-- service left -->
                     <div class="col-lg-8 mb-2-9 mb-lg-0">
                         <div>
-                            <img class="mb-2-6 border-radius-10" src="public/img/services/service-detail-02.jpg" alt="...">
+                            <img class="mb-2-6 border-radius-10" src="public/img/services/service-detail-02.jpg" alt="Personalized nutrition service illustration">
                             <h3 class="h4 mb-3">Personalized Nutrition</h3>
                             <p class="w-95">
                                 Personalized nutrition involves tailoring dietary recommendations to an individual's unique genetic makeup, lifestyle, health goals, and preferences. Unlike generic diets, this approach ensures that nutrition plans are customized to optimize health, prevent diseases, and enhance overall wellbeing.
@@ -50,7 +50,7 @@
                                                 <div class="d-flex mb-1-9">
                                                     <div class="flex-shrink-0">
                                                         <div class="about-icon">
-                                                            <img src="public/img/icons/icon-13.png" alt="...">
+                                                            <img src="public/img/icons/icon-13.png" alt="Heart healthy icon">
                                                         </div>
                                                     </div>
                                                     <div class="flex-grow-1 ms-3">
@@ -61,7 +61,7 @@
                                                 <div class="d-flex mb-1-9">
                                                     <div class="flex-shrink-0">
                                                         <div class="about-icon">
-                                                            <img src="public/img/icons/icon-14.png" alt="...">
+                                                            <img src="public/img/icons/icon-14.png" alt="Diabetic icon">
                                                         </div>
                                                     </div>
                                                     <div class="flex-grow-1 ms-3">
@@ -72,7 +72,7 @@
                                                 <div class="d-flex mb-1-9">
                                                     <div class="flex-shrink-0">
                                                         <div class="about-icon">
-                                                            <img src="public/img/icons/icon-16.png" alt="...">
+                                                            <img src="public/img/icons/icon-16.png" alt="Low sodium icon">
                                                         </div>
                                                     </div>
                                                     <div class="flex-grow-1 ms-3">
@@ -83,7 +83,7 @@
                                                 <div class="d-flex">
                                                     <div class="flex-shrink-0">
                                                         <div class="about-icon">
-                                                            <img src="public/img/icons/icon-15.png" alt="...">
+                                                            <img src="public/img/icons/icon-15.png" alt="Low carb icon">
                                                         </div>
                                                     </div>
                                                     <div class="flex-grow-1 ms-3">
@@ -95,12 +95,13 @@
                                         </div>
                                         <div class="col-xl-6 order-1 order-xl-2 mt-1-9">
                                             <div>
-                                                <img src="public/img/content/about-04.jpg" class="border-radius-10" alt="...">
+                                                <img src="public/img/content/about-04.jpg" class="border-radius-10" alt="Nutrition benefits illustration">
                                             </div>
                                         </div>
                                     </div>
                                 </div>
                             </div>
+                            <!--
                             <h3 class="h4 mb-3">Our Nutrition Trainer</h3>
                             <p class="mb-1-9 w-lg-95">Our certified nutrition trainers specialize in personalized plans that consider how nutrients interact with your body's unique needs. From initial assessment to ongoing support, we guide you through consumption, absorption, and utilization of nutrients for optimal health, growth, and disease prevention.</p>
                             <div class="row mt-n1-9">
@@ -114,7 +115,7 @@
                                                 <a href="#!" class="card-icon fab fa-instagram"></a>
                                             </div>
                                             <a href="#!" class="card-inner-img position-relative overflow-hidden">
-                                                <img src="public/img/team/team-01.jpg" alt="...">
+                                                <img src="public/img/team/team-01.jpg" alt="Daniel Hook profile">
                                             </a>
                                         </div>
                                         <div class="card-body text-center py-4">
@@ -133,7 +134,7 @@
                                                 <a href="#!" class="card-icon fab fa-instagram"></a>
                                             </div>
                                             <a href="#!" class="card-inner-img position-relative overflow-hidden">
-                                                <img src="public/img/team/team-02.jpg" alt="...">
+                                                <img src="public/img/team/team-02.jpg" alt="Holly Parent profile">
                                             </a>
                                         </div>
                                         <div class="card-body text-center py-4">
@@ -152,7 +153,7 @@
                                                 <a href="#!" class="card-icon fab fa-instagram"></a>
                                             </div>
                                             <a href="#!" class="card-inner-img position-relative overflow-hidden">
-                                                <img src="public/img/team/team-03.jpg" alt="...">
+                                                <img src="public/img/team/team-03.jpg" alt="Jona Johnson profile">
                                             </a>
                                         </div>
                                         <div class="card-body text-center py-4">
@@ -162,6 +163,7 @@
                                     </div>
                                 </div>
                             </div>
+                            -->
                         </div>
                     </div>
                     <!-- end service left -->
@@ -235,7 +237,7 @@
                             </aside>
                             <aside class="bg-secondary border-radius-10">
                                 <div class="banner-wrapper">
-                                    <img src="public/img/content/service-banner.jpg" class="border-top-radius-10" alt="...">
+                                    <img src="public/img/content/service-banner.jpg" class="border-top-radius-10" alt="Service banner">
                                     <div class="p-2-2 position-relative border-bottom-radius-10 bg-secondary text-center">
                                         <div class="icon-boxs bg-primary">
                                             <i class="ti-headphone-alt fs-1 text-white"></i>

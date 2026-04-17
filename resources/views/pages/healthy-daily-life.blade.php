@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Home')
+@section('title', 'Healthy Daily Life')
 
 @section('content')
 <!-- PAGE TITLE
@@ -96,6 +96,7 @@
                                     </div>
                                 </div>
                             </div>
+                            <!--
                             <div class="mb-2-2">
                                 <h3 class="h4 mb-3">Our Nutrition Trainer</h3>
                                 <p class="mb-1-9 w-lg-95">Our nutrition trainers help you build a healthy daily life with personalized guidance and simple tools. We focus on practical food choices, meal timing, and lifestyle habits that improve digestion, energy, and mental clarity.</p>
@@ -160,6 +161,7 @@
                                     </div>
                                 </div>
                             </div>
+                            -->
                         </div>
                     </div>
                     <!-- end service left --> 
