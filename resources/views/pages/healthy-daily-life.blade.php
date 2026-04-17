@@ -12,8 +12,8 @@
                         <h1>Healthy Daily Life</h1>
                         <div class="breadcrumb">
                             <ul>
-                                <li><a href="index.html">Home</a></li>
-                                <li><a href="#!">Healthy Daily Life</a></li>
+                                <li><a href="{{ route('home') }}">Home</a></li>
+                                <li><a href="{{ route('healthy-daily-life') }}">Healthy Daily Life</a></li>
                             </ul>
                         </div>
                     </div>
@@ -23,7 +23,7 @@
             <div class="bg-secondary p-1-6 d-lg-block rounded-circle position-absolute top-25 right-25 ani-top-bottom d-none z-index-3"></div>
             <div class="bg-white p-2 d-sm-inline-block rounded-circle position-absolute top-40 left-25 ani-left-right d-none z-index-3"></div>
         </section>
-		<!-- HEALTHY-DAILY-LIFE
+        <!-- HEALTHY-DAILY-LIFE
         ================================================== -->
         <section>
             <div class="container">
@@ -34,19 +34,19 @@
                             <div class="row g-md-2 mb-1-9 mb-md-2-2">
                                 <div class="col-md-8">
                                     <div>
-                                        <img src="public/img/services/service-detail-04.jpg" class="border-radius-10" alt="...">
+                                        <img src="public/img/services/service-detail-04.jpg" class="border-radius-10" alt="Healthy daily life">
                                     </div>
                                 </div>
                                 <div class="col-md-4">
                                     <div class="row g-md-2">
                                         <div class="col-sm-12">
                                             <div class="d-none d-md-block">
-                                                <img src="public/img/content/healthy-daily-life-01.jpg" class="border-radius-10" alt="...">
+                                                <img src="public/img/content/healthy-daily-life-01.jpg" class="border-radius-10" alt="Healthy food">
                                             </div>
                                         </div>
                                         <div class="col-sm-12">
                                             <div class="d-none d-md-block">
-                                                <img src="public/img/content/healthy-daily-life-02.jpg" class="border-radius-10" alt="...">
+                                                <img src="public/img/content/healthy-daily-life-02.jpg" class="border-radius-10" alt="Daily wellness habit">
                                             </div>
                                         </div>
                                     </div>
@@ -54,51 +54,51 @@
                             </div>
                             <h3 class="h4 mb-3">Healthy Daily Life</h3>
                             <p class="w-95">
-                                Healthy eating habits for people comprise of consuming the right food at the right time and in the right quantity. Consumption of a balanced diet is very important for your child’s growth and development. Good eating habits comprise of consuming the right food at the right time and in the right quantity.
+                                Healthy daily life is built on balanced habits that support energy, mood, and long-term wellbeing. This includes eating nutrient-dense meals, staying hydrated, moving your body regularly, prioritizing rest, and managing stress.
                             </p>
                             <p class="w-95">
-                                Hence, make sure to include baby solid foods that is rich in energy and all macronutrients (proteins, fats and carbohydrates) and micronutrients (vitamin, minerals) in your child’s diet. Moreover, include green leafy vegetables and seasonal fruits in their daily healthy food habit diet. Make their mealtime interesting and exciting by including nutritious snacks.
+                                Small, consistent choices—such as choosing whole foods, planning meals ahead, taking short activity breaks, and practicing mindful breathing—create a stronger foundation for physical and mental health. A healthy lifestyle should feel practical, enjoyable, and sustainable.
                             </p>
                             <h3 class="h4 mb-3">Our Challenges And Solutions</h3>
-                            <p>There are numerous variants of Lorem Ipsum passages, but the majority have been altered in some way, either through the addition of humor or random words that do not appear even remotely believable.If you intend to use a portion of Lorem Ipsum, you must ensure that nothing embarrassing is concealed in the middle of the text.</p>
+                            <p>Maintaining a healthy routine can be difficult when life gets busy. Common obstacles include limited time, irregular meals, fatigue, and confusing nutrition advice. Our goal is to simplify healthy living with realistic strategies that fit your everyday schedule.</p>
                             <div class="row mb-5 mt-lg-n1-9 align-items-center">
                                 <div class="col-md-5 mt-lg-1-9 order-2 order-md-1">
                                     <div class="bg-light p-4 ps-xl-5 position-relative shadow challenges-table">
                                         <h2 class="h4">Challenges</h2>
                                         <ul class="list-style1 mb-0 ">
-                                            <li><i class="ti-check-box text-secondary me-3 font-weight-500 align-middle"></i>Nutritional assessment</li>
-                                            <li><i class="ti-check-box text-secondary me-3 font-weight-500 align-middle"></i>Meal planning and analysis</li>
-                                            <li><i class="ti-check-box text-secondary me-3 font-weight-500 align-middle"></i>Weight assessment</li>
+                                            <li><i class="ti-check-box text-secondary me-3 font-weight-500 align-middle"></i>Busy schedules and meal timing</li>
+                                            <li><i class="ti-check-box text-secondary me-3 font-weight-500 align-middle"></i>Poor hydration and snack choices</li>
+                                            <li><i class="ti-check-box text-secondary me-3 font-weight-500 align-middle"></i>Low energy and inconsistent sleep</li>
                                         </ul>
                                     </div>
                                 </div>
                                 <div class="col-md-7 mt-lg-1-9 order-1 order-md-2">
                                     <div>
-                                        <img src="public/img/content/healthy-daily-life-03.jpg" class="shadow health-img" alt="...">
+                                        <img src="public/img/content/healthy-daily-life-03.jpg" class="shadow health-img" alt="Wellness support">
                                     </div>
                                 </div>
                             </div>
-                            <p class="mb-2-9">Diet evolves over time, being influenced by many social and economic factors that interact in a complex manner to shape individual dietary patterns. These factors include income, food prices, individual preferences and beliefs, cultural traditions, and geographical and environmental aspects. Therefore, promoting a balanced and healthy diet – requires the involvement of multiple sectors and stakeholders, including government, and the public and private sectors.</p>
+                            <p class="mb-2-9">A healthy daily life is more than a diet plan. It is a set of habits that adapt to your routine and support your priorities. By addressing food, movement, sleep, and mindset together, you create a lifestyle that helps you feel balanced, strong, and resilient.</p>
                             <div class="row mt-n1-9 mb-5 align-items-center">
                                 <div class="col-md-7 mt-lg-1-9">
                                     <div>
-                                        <img src="public/img/content/healthy-daily-life-04.jpg" class="shadow health-img" alt="...">
+                                        <img src="public/img/content/healthy-daily-life-04.jpg" class="shadow health-img" alt="Healthy lifestyle">
                                     </div>
                                 </div>
                                 <div class="col-md-5 mt-lg-1-9">
                                     <div class="bg-light p-4 ps-xl-5 position-relative shadow solution-table">
+                                        <h2 class="h4">Solutions</h2>
                                         <ul class="list-style1 mb-0">
-                                            <h2 class="h4">Solutions</h2>
-                                            <li><i class="ti-check-box text-secondary me-3 font-weight-500 align-middle"></i>Client monitoring in real-time</li>
-                                            <li><i class="ti-check-box text-secondary me-3 font-weight-500 align-middle"></i>Physical activities</li>
-                                            <li><i class="ti-check-box text-secondary me-3 font-weight-500 align-middle"></i>Psychological help</li>
+                                            <li><i class="ti-check-box text-secondary me-3 font-weight-500 align-middle"></i>Personalized meal planning</li>
+                                            <li><i class="ti-check-box text-secondary me-3 font-weight-500 align-middle"></i>Daily movement and stretching routines</li>
+                                            <li><i class="ti-check-box text-secondary me-3 font-weight-500 align-middle"></i>Hydration, sleep, and stress support</li>
                                         </ul>
                                     </div>
                                 </div>
                             </div>
                             <div class="mb-2-2">
                                 <h3 class="h4 mb-3">Our Nutrition Trainer</h3>
-                                <p class="mb-1-9 w-lg-95">Nutrition is the science that interprets the interaction of nutrients and other substances in food in relation to maintenance, growth, reproduction, health and disease of an organism. It includes food intake, absorption, assimilation, biosynthesis, catabolism, and excretion.</p>
+                                <p class="mb-1-9 w-lg-95">Our nutrition trainers help you build a healthy daily life with personalized guidance and simple tools. We focus on practical food choices, meal timing, and lifestyle habits that improve digestion, energy, and mental clarity.</p>
                                 <div class="row mt-n1-9">
                                     <div class="col-sm-6 col-md-4 mt-2-9">
                                         <div class="card card-style5 border-0 border-radius-10">
@@ -110,7 +110,7 @@
                                                     <a href="#!" class="card-icon fab fa-instagram"></a>
                                                 </div>
                                                 <a href="#!" class="card-inner-img position-relative overflow-hidden">
-                                                    <img src="public/img/team/team-01.jpg" alt="...">
+                                                    <img src="public/img/team/team-01.jpg" alt="Nutrition trainer">
                                                 </a>
                                             </div>
                                             <div class="card-body text-center py-4">
@@ -126,10 +126,11 @@
                                                     <span class="card-icon ti-plus"></span>
                                                     <a href="#!" class="card-icon fab fa-twitter"></a>
                                                     <a href="#!" class="card-icon fab fa-facebook-f"></a>
+                                                    <a href="#!" class="card-icon fab fa-facebook-f"></a>
                                                     <a href="#!" class="card-icon fab fa-instagram"></a>
                                                 </div>
                                                 <a href="#!" class="card-inner-img position-relative overflow-hidden">
-                                                    <img src="public/img/team/team-02.jpg" alt="...">
+                                                    <img src="public/img/team/team-02.jpg" alt="Nutrition expert">
                                                 </a>
                                             </div>
                                             <div class="card-body text-center py-4">
@@ -148,7 +149,7 @@
                                                     <a href="#!" class="card-icon fab fa-instagram"></a>
                                                 </div>
                                                 <a href="#!" class="card-inner-img position-relative overflow-hidden">
-                                                    <img src="public/img/team/team-03.jpg" alt="...">
+                                                    <img src="public/img/team/team-03.jpg" alt="Nutrition coach">
                                                 </a>
                                             </div>
                                             <div class="card-body text-center py-4">
@@ -190,7 +191,7 @@
                                         </div>
                                         <div class="flex-grow-1 ms-3">
                                             <h6 class="mb-1">Email Address</h6>
-                                            <p class="mb-0">info@fit2wellness.in</p>
+                                            <p class="mb-0">support@fit2wellness.in</p>
                                         </div>
                                     </div>
                                     <div class="d-flex align-items-center mb-4">
@@ -232,7 +233,7 @@
                             </aside>
                             <aside class="bg-secondary border-radius-10">
                                 <div class="banner-wrapper">
-                                    <img src="public/img/content/service-banner.jpg" class="border-top-radius-10" alt="...">
+                                    <img src="public/img/content/service-banner.jpg" class="border-top-radius-10" alt="Service support">
                                     <div class="p-2-2 position-relative border-bottom-radius-10 bg-secondary text-center">
                                         <div class="icon-boxs bg-primary">
                                             <i class="ti-headphone-alt fs-1 text-white"></i>
@@ -240,7 +241,7 @@
                                         <h4 class="mb-3 text-white">How Can We Help?</h4>
                                         <ul class="text-center list-unstyled mb-0">
                                             <li class="text-white mb-2"><i class="fa fa-phone small text-white me-2"></i><a href="#!" class="text-white">(+91) 8667200540</a></li>
-                                            <li class="text-white"><i class="fa fa-envelope-open small text-white me-2"></i><a href="#!" class="text-white">vickyraghav794@gmail.com</a></li>
+                                            <li class="text-white"><i class="fa fa-envelope-open small text-white me-2"></i><a href="#!" class="text-white">support@fit2wellness.in</a></li>
                                         </ul>
                                     </div>
                                 </div>

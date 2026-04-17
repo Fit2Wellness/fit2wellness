@@ -31,7 +31,7 @@
                                     <i class="ti-email header-icon text-primary display-14"></i>
                                     <div class="media-body ms-3">
                                         <span class="font-weight-600 d-block display-29">Mail Us</span>
-                                        <span class="display-29 d-block"><a href="mailto:vickyraghav794@gmail.com" class="display-29 d-block">vickyraghav794@gmail.com</a></span>
+                                        <span class="display-29 d-block"><a href="mailto:support@fit2wellness.in" class="display-29 d-block">support@fit2wellness.in</a></span>
                                     </div>
                                 </div>
                             </div>

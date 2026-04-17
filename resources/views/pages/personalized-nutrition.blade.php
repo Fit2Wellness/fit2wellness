@@ -12,8 +12,8 @@
                         <h1>Personalized Nutrition</h1>
                         <div class="breadcrumb">
                             <ul>
-                                <li><a href="index.html">Home</a></li>
-                                <li><a href="#!">Personalized Nutrition</a></li>
+                                <li><a href="{{ route('home') }}">Home</a></li>
+                                <li><a href="{{ route('personalized-nutrition') }}">Personalized Nutrition</a></li>
                             </ul>
                         </div>
                     </div>
@@ -23,7 +23,7 @@
             <div class="bg-secondary p-1-6 d-lg-block rounded-circle position-absolute top-25 right-25 ani-top-bottom d-none z-index-3"></div>
             <div class="bg-white p-2 d-sm-inline-block rounded-circle position-absolute top-40 left-25 ani-left-right d-none z-index-3"></div>
         </section>
-		<!-- PERSONALIZED NUTRITION
+        <!-- PERSONALIZED NUTRITION
         ================================================== -->
         <section>
             <div class="container">
@@ -34,12 +34,15 @@
                             <img class="mb-2-6 border-radius-10" src="public/img/services/service-detail-02.jpg" alt="...">
                             <h3 class="h4 mb-3">Personalized Nutrition</h3>
                             <p class="w-95">
-                                It has long been known that when looking at a page's layout, a reader will be distracted by the readable content. This is known as personalized nutrition.Instead of using "Content here, content here," which gives the impression of readable English, Lorem Ipsum is chosen for its more or less normal letter distribution.Lorem Ipsum is now the default model text for many desktop publishing applications and web page editors. You can find it by searching for "lorem ipsum."</p>
-                                <p>It has lengthy been regarded that a page's format will motive a reader to grow to be distracted with the aid of using the readable content.Lorem Ipsum is Nourishment sham textual content of the printing and typesetting enterprise Sustenance.Since then, Lorem Ipsum has been the enterprise fashionable for dummy textual content.</p>
+                                Personalized nutrition involves tailoring dietary recommendations to an individual's unique genetic makeup, lifestyle, health goals, and preferences. Unlike generic diets, this approach ensures that nutrition plans are customized to optimize health, prevent diseases, and enhance overall wellbeing.
+                            </p>
+                            <p class="w-95">
+                                Our experts assess factors such as age, gender, activity level, medical history, and food sensitivities to create bespoke meal plans. This method promotes sustainable eating habits, improves nutrient absorption, and supports long-term health outcomes.
+                            </p>
                             <div class="row mb-2-2">
                                 <div class="col-lg-12">
                                     <h3 class="mb-3">Why Is It Best?</h3>
-                                    <p class="w-95 mb-1-9">This is the first truly online generator, as all other Lorem Ipsum generators typically repeat predefined chunks as needed.Lorem Ipsum looks reasonable because it uses a Latin dictionary with more than 200 words and a few examples of sentence structures.</p>
+                                    <p class="w-95 mb-1-9">Personalized nutrition stands out because it addresses individual differences, leading to more effective results. By considering personal data, it helps in achieving specific goals like weight management, energy boost, or managing chronic conditions, making it superior to one-size-fits-all approaches.</p>
                                     
                                     <div class="row mt-n1-9 align-items-center">
                                         <div class="col-xl-6 order-2 order-xl-1 mt-1-9">
@@ -52,7 +55,7 @@
                                                     </div>
                                                     <div class="flex-grow-1 ms-3">
                                                         <h4 class="h5">Heart Healthy</h4>
-                                                        <p class="mb-0">Our nutrition team love the benefits of exercise and healthy food.</p>
+                                                        <p class="mb-0">Focuses on foods that support cardiovascular health, reducing cholesterol and blood pressure through balanced, nutrient-rich diets.</p>
                                                     </div>
                                                 </div>
                                                 <div class="d-flex mb-1-9">
@@ -63,7 +66,7 @@
                                                     </div>
                                                     <div class="flex-grow-1 ms-3">
                                                         <h4 class="h5">Diabetic</h4>
-                                                        <p class="mb-0">Our nutrition team love the benefits of exercise and healthy food.</p>
+                                                        <p class="mb-0">Tailored plans to manage blood sugar levels with appropriate carbohydrate intake and glycemic control.</p>
                                                     </div>
                                                 </div>
                                                 <div class="d-flex mb-1-9">
@@ -74,7 +77,7 @@
                                                     </div>
                                                     <div class="flex-grow-1 ms-3">
                                                         <h4 class="h5">Low Sodium</h4>
-                                                        <p class="mb-0">Our nutrition team love the benefits of exercise and healthy food.</p>
+                                                        <p class="mb-0">Emphasizes low-sodium options to protect heart health and reduce the risk of hypertension.</p>
                                                     </div>
                                                 </div>
                                                 <div class="d-flex">
@@ -85,7 +88,7 @@
                                                     </div>
                                                     <div class="flex-grow-1 ms-3">
                                                         <h4 class="h5">Low Carb</h4>
-                                                        <p class="mb-0">Our nutrition team love the benefits of exercise and healthy food.</p>
+                                                        <p class="mb-0">Designed to limit carbohydrates for weight loss, improved insulin sensitivity, and metabolic health.</p>
                                                     </div>
                                                 </div>
                                             </div>
@@ -99,7 +102,7 @@
                                 </div>
                             </div>
                             <h3 class="h4 mb-3">Our Nutrition Trainer</h3>
-                            <p class="mb-1-9 w-lg-95">The study of how food's nutrients and other substances interact with one another in relation to an organism's health, disease, growth, and maintenance is known as nutrition.Consumption, absorption, assimilation, biosynthesis, catabolism, and elimination are all included.</p>
+                            <p class="mb-1-9 w-lg-95">Our certified nutrition trainers specialize in personalized plans that consider how nutrients interact with your body's unique needs. From initial assessment to ongoing support, we guide you through consumption, absorption, and utilization of nutrients for optimal health, growth, and disease prevention.</p>
                             <div class="row mt-n1-9">
                                 <div class="col-sm-6 col-md-4 mt-2-9">
                                     <div class="card card-style5 border-0 border-radius-10">
@@ -190,7 +193,7 @@
                                         </div>
                                         <div class="flex-grow-1 ms-3">
                                             <h6 class="mb-1">Email Address</h6>
-                                            <p class="mb-0">info@fit2wellness.in</p>
+                                            <p class="mb-0">support@fit2wellness.in</p>
                                         </div>
                                     </div>
                                     <div class="d-flex align-items-center mb-4">
@@ -240,7 +243,7 @@
                                         <h4 class="mb-3 text-white">How Can We Help?</h4>
                                         <ul class="text-center list-unstyled mb-0">
                                             <li class="text-white mb-2"><i class="fa fa-phone small text-white me-2"></i><a href="#!" class="text-white">(+91) 8667200540</a></li>
-                                            <li class="text-white"><i class="fa fa-envelope-open small text-white me-2"></i><a href="#!" class="text-white">vickyraghav794@gmail.com</a></li>
+                                            <li class="text-white"><i class="fa fa-envelope-open small text-white me-2"></i><a href="#!" class="text-white">support@fit2wellness.in</a></li>
                                         </ul>
                                     </div>
                                 </div>

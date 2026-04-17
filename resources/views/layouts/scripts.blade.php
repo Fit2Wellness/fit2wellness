@@ -20,6 +20,7 @@
 <script src="{{ asset('public/quform/js/scripts.js') }}"></script>
 
 <!-- Google tag (gtag.js) -->
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0M7C7Y16PD"></script>
 <script>
   window.dataLayer = window.dataLayer || [];

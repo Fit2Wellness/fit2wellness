@@ -6,9 +6,9 @@
                     <div class="col-md-6 col-lg-6 col-xl-4 mt-2-6">
                         <div class="pe-md-5">
                             <div class="footer-logo mb-1-9">
-                                <a href="index.html"><img src="public/img/logos/logo-inner.png" alt="..."></a>
+                                <a href="{{ route('home') }}"><img src="public/img/logos/logo-inner.png" alt="Fit2Wellness logo"></a>
                             </div>
-                            <p class="text-white mb-1-6 mb-lg-1-9 opacity9">We had been the maximum trusted “Health care Nutrition” guide for 25 years, & We are pleased with our wealthy history.</p>
+                            <p class="text-white mb-1-6 mb-lg-1-9 opacity9">Established in 2025, Fit2Wellness is a trusted nutrition and wellness center dedicated to helping you achieve optimal health through personalized meal plans, expert coaching, and sustainable lifestyle habits.</p>
                             <ul class="footer-social-style1">
                                 <li>
                                     <a href="#!"><i class="fab fa-facebook-f"></i></a>
@@ -95,7 +95,7 @@
             <div class="footer-bar">
                 <div class="container">
                     <div class="text-center">
-                        <p class="d-inline-block text-white mb-0 display-30 display-lg-29">&copy; <span class="current-year"></span> Lifestyle Powered By <a href="#!" class="text-secondary white-hover">Astrosoft Solutions</a></p>
+                        <p class="d-inline-block text-white mb-0 display-30 display-lg-29">&copy; <span class="current-year">2026</span> Fit2Wellness Powered By <a href="#!" class="text-secondary white-hover">Astrosoft Solutions</a></p>
                     </div>
                 </div>
             </div>

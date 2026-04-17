@@ -12,8 +12,8 @@
                         <h1>Appointment</h1>
                         <div class="breadcrumb">
                             <ul>
-                                <li><a href="index.html">Home</a></li>
-                                <li><a href="#!">Appointment</a></li>
+                                <li><a href="{{ route('home') }}">Home</a></li>
+                                <li><a href="{{ route('appointment') }}">Appointment</a></li>
                             </ul>
                         </div>
                     </div>

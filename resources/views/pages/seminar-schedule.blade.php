@@ -12,8 +12,8 @@
                         <h1>Seminar Schedule</h1>
                         <div class="breadcrumb">
                             <ul>
-                                <li><a href="index.html">Home</a></li>
-                                <li><a href="#!">Seminar Schedule</a></li>
+                                <li><a href="{{ route('home') }}">Home</a></li>
+                                <li><a href="{{ route('seminar-schedule') }}">Seminar Schedule</a></li>
                             </ul>
                         </div>
                     </div>
@@ -23,7 +23,7 @@
             <div class="bg-secondary p-1-6 d-lg-block rounded-circle position-absolute top-25 right-25 ani-top-bottom d-none z-index-3"></div>
             <div class="bg-white p-2 d-sm-inline-block rounded-circle position-absolute top-40 left-25 ani-left-right d-none z-index-3"></div>
         </section>
-		<!-- TAB
+        <!-- TAB
         ================================================== -->
         <section class="seminar-section pb-0">
             <div class="container">
@@ -38,36 +38,12 @@
                     <div class="col-xl-12">
                         <div class="horizontaltab tab-style2">
                             <ul class="resp-tabs-list hor_1">
-                                <li>
-                                    <div class="tab-box">
-                                        <h6>Monday</h6>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="tab-box">
-                                        <h6>Tuesday</h6>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="tab-box">
-                                        <h6>Wednesday</h6>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="tab-box">
-                                        <h6>Thursday</h6>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="tab-box">
-                                        <h6>Friday</h6>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="tab-box">
-                                        <h6>Saturday</h6>
-                                    </div>
-                                </li>
+                                <li><div class="tab-box"><h6>Monday</h6></div></li>
+                                <li><div class="tab-box"><h6>Tuesday</h6></div></li>
+                                <li><div class="tab-box"><h6>Wednesday</h6></div></li>
+                                <li><div class="tab-box"><h6>Thursday</h6></div></li>
+                                <li><div class="tab-box"><h6>Friday</h6></div></li>
+                                <li><div class="tab-box"><h6>Saturday</h6></div></li>
                             </ul>
                             <div class="resp-tabs-container hor_1">
                                 <div>
@@ -80,11 +56,11 @@
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>6:00 AM - 7:00 AM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-01.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-01.jpg" class="border-radius-10" alt="Morning workout session">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Sports nutrition summit</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Morning Movement Habits</h4>
+                                                        <p class="mb-0 text-white">Start your week with energizing movement, posture work, and simple routines that improve circulation and focus.</p> 
                                                     </div>
                                                 </div>
                                             </div>
@@ -97,11 +73,11 @@
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>8:00 AM - 9:00 AM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-02.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-02.jpg" class="border-radius-10" alt="Healthy breakfast ideas">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Real reason behind breakfast.</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Smart Breakfast Choices</h4>
+                                                        <p class="mb-0 text-white">Learn quick breakfast ideas that support energy, satiety, and stable blood sugar throughout the morning.</p> 
                                                     </div>
                                                 </div>
                                             </div>
@@ -114,11 +90,11 @@
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>12:00 PM - 1:00 PM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-03.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-03.jpg" class="border-radius-10" alt="Balanced lunch planning">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Diet for pregnant women</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Balanced Lunch Planning</h4>
+                                                        <p class="mb-0 text-white">Discover how balanced meals can keep you full, focused, and strong through the afternoon.</p> 
                                                     </div>
                                                 </div>
                                             </div>
@@ -131,11 +107,11 @@
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>07:00 PM - 8:00 PM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-04.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-04.jpg" class="border-radius-10" alt="Healthy evening meals">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Easy ways to facilitate exercise</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Evening Recovery Meals</h4>
+                                                        <p class="mb-0 text-white">Learn how a mindful dinner supports digestion, restful sleep, and next-day energy.</p> 
                                                     </div>
                                                 </div>
                                             </div>
@@ -144,7 +120,6 @@
                                 </div>
                                 <div>
                                     <div class="row g-0">
-                                        
                                         <div class="col-md-6 col-xl-3">
                                             <div class="bg-dark text-center h-100 border-md-end borders-bottom border-xl-bottom-0 border-white-opacity1">
                                                 <div class="text-white p-4 p-lg-5 seminar-detail position-relative">
@@ -153,28 +128,28 @@
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>8:00 AM - 9:00 AM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-02.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-02.jpg" class="border-radius-10" alt="Morning nutrition">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Real reason behind breakfast.</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Protein-Packed Starts</h4>
+                                                        <p class="mb-0 text-white">Build better breakfasts with protein, fiber, and healthy fats for lasting strength and appetite control.</p> 
                                                     </div>
                                                 </div>
                                             </div>
                                         </div>
                                         <div class="col-md-6 col-xl-3">
-                                            <div class="bg-dark text-center h-100  border-xl-end borders-bottom border-xl-bottom-0 border-white-opacity1">
+                                            <div class="bg-dark text-center h-100 border-xl-end borders-bottom border-xl-bottom-0 border-white-opacity1">
                                                 <div class="p-4 p-lg-5 seminar-detail position-relative">
                                                     <div class="mb-1-6">
                                                         <p class="display-25 text-secondary fw-bolder mb-0">Exercise</p>
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>6:00 AM - 7:00 AM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-01.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-01.jpg" class="border-radius-10" alt="Cardio session">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Sports nutrition summit</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Cardio & Mobility</h4>
+                                                        <p class="mb-0 text-white">Improve stamina and joint flexibility with low-impact cardio and guided mobility exercises.</p> 
                                                     </div>
                                                 </div>
                                             </div>
@@ -187,11 +162,11 @@
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>07:00 PM - 8:00 PM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-04.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-04.jpg" class="border-radius-10" alt="Dinner planning">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Easy ways to facilitate exercise</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Meal Timing for Recovery</h4>
+                                                        <p class="mb-0 text-white">Find the best dinner habits to support muscle repair, sleep quality, and next-day performance.</p> 
                                                     </div>
                                                 </div>
                                             </div>
@@ -204,11 +179,11 @@
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>12:00 PM - 1:00 PM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-03.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-03.jpg" class="border-radius-10" alt="Quick lunch ideas">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Diet for pregnant women</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Quick Lunch Prep</h4>
+                                                        <p class="mb-0 text-white">Plan balanced lunches that are easy to prepare and keep you energized through the afternoon.</p> 
                                                     </div>
                                                 </div>
                                             </div>
@@ -226,11 +201,11 @@
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>6:00 AM - 7:00 AM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-01.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-01.jpg" class="border-radius-10" alt="Strength training">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Sports nutrition summit</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Strength Training Basics</h4>
+                                                        <p class="mb-0 text-white">Learn safe strength-building techniques to improve posture, balance, and daily performance.</p> 
                                                     </div>
                                                 </div>
                                             </div>
@@ -243,11 +218,11 @@
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>8:00 AM - 9:00 AM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-02.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-02.jpg" class="border-radius-10" alt="Breakfast nutrition">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Real reason behind breakfast.</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Meal Timing for Metabolism</h4>
+                                                        <p class="mb-0 text-white">Understand how timing your morning meal supports metabolism and steady energy release.</p> 
                                                     </div>
                                                 </div>
                                             </div>
@@ -260,11 +235,11 @@
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>12:00 PM - 1:00 PM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-03.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-03.jpg" class="border-radius-10" alt="Hormone balance nutrition">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Diet for pregnant women</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Balanced Eating for Hormones</h4>
+                                                        <p class="mb-0 text-white">Explore food choices that support hormonal balance, digestion, and mood throughout the week.</p> 
                                                     </div>
                                                 </div>
                                             </div>
@@ -277,89 +252,15 @@
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>07:00 PM - 8:00 PM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-04.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-04.jpg" class="border-radius-10" alt="Light dinner options">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Easy ways to facilitate exercise</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Light Evening Meals</h4>
+                                                        <p class="mb-0 text-white">Find out how lighter dinner choices can improve sleep and recovery after a busy day.</p> 
                                                     </div>
                                                 </div>
                                             </div>
                                         </div>
-                                    </div>  
-                                </div>
-                                <div>
-                                    <div class="row g-0">
-                                        
-                                        <div class="col-md-6 col-xl-3">
-                                            <div class="bg-dark text-center h-100 border-md-end borders-bottom border-xl-bottom-0 border-white-opacity1">
-                                                <div class="text-white p-4 p-lg-5 seminar-detail position-relative">
-                                                    <div class="mb-1-6">
-                                                        <p class="display-25 text-secondary fw-bolder mb-0">Breakfast</p>
-                                                        <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>8:00 AM - 9:00 AM</h6>
-                                                    </div>
-                                                    <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-02.jpg" class="border-radius-10" alt="...">
-                                                    </div>
-                                                    <div>
-                                                        <h4 class="text-secondary display-lg-25">Real reason behind breakfast.</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6 col-xl-3">
-                                            <div class="bg-dark text-center h-100  border-xl-end borders-bottom border-xl-bottom-0 border-white-opacity1">
-                                                <div class="p-4 p-lg-5 seminar-detail position-relative">
-                                                    <div class="mb-1-6">
-                                                        <p class="display-25 text-secondary fw-bolder mb-0">Exercise</p>
-                                                        <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>6:00 AM - 7:00 AM</h6>
-                                                    </div>
-                                                    <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-01.jpg" class="border-radius-10" alt="...">
-                                                    </div>
-                                                    <div>
-                                                        <h4 class="text-secondary display-lg-25">Sports nutrition summit</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6 col-xl-3">
-                                            <div class="bg-dark text-center h-100 border-md-end border-white-opacity1 borders-bottom border-md-bottom-0">
-                                                <div class="text-white p-4 p-lg-5 seminar-detail position-relative">
-                                                    <div class="mb-1-6">
-                                                        <p class="display-25 text-secondary fw-bolder mb-0">Dinner</p>
-                                                        <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>07:00 PM - 8:00 PM</h6>
-                                                    </div>
-                                                    <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-04.jpg" class="border-radius-10" alt="...">
-                                                    </div>
-                                                    <div>
-                                                        <h4 class="text-secondary display-lg-25">Easy ways to facilitate exercise</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6 col-xl-3">
-                                            <div class="bg-dark text-center h-100">
-                                                <div class="text-white p-4 p-lg-5 seminar-detail position-relative">
-                                                    <div class="mb-1-6">
-                                                        <p class="display-25 text-secondary fw-bolder mb-0">Diet</p>
-                                                        <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>12:00 PM - 1:00 PM</h6>
-                                                    </div>
-                                                    <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-03.jpg" class="border-radius-10" alt="...">
-                                                    </div>
-                                                    <div>
-                                                        <h4 class="text-secondary display-lg-25">Diet for pregnant women</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        
                                     </div>  
                                 </div>
                                 <div>
@@ -372,11 +273,11 @@
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>6:00 AM - 7:00 AM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-01.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-01.jpg" class="border-radius-10" alt="Core stability class">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Sports nutrition summit</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Core Stability Session</h4>
+                                                        <p class="mb-0 text-white">Build core strength and stability to support better posture and reduce everyday strain.</p> 
                                                     </div>
                                                 </div>
                                             </div>
@@ -389,11 +290,11 @@
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>8:00 AM - 9:00 AM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-02.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-02.jpg" class="border-radius-10" alt="Healthy smoothie ideas">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Real reason behind breakfast.</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Smoothies & Snack Ideas</h4>
+                                                        <p class="mb-0 text-white">Try easy breakfast and snack combinations that help keep cravings in check all day.</p> 
                                                     </div>
                                                 </div>
                                             </div>
@@ -406,11 +307,11 @@
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>12:00 PM - 1:00 PM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-03.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-03.jpg" class="border-radius-10" alt="Mindful lunch choices">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Diet for pregnant women</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Mindful Lunch Planning</h4>
+                                                        <p class="mb-0 text-white">Learn how to choose meals that support steady energy and digestive comfort through the afternoon.</p> 
                                                     </div>
                                                 </div>
                                             </div>
@@ -423,11 +324,11 @@
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>07:00 PM - 8:00 PM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-04.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-04.jpg" class="border-radius-10" alt="Family dinner guide">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Easy ways to facilitate exercise</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Family-Friendly Dinners</h4>
+                                                        <p class="mb-0 text-white">Create balanced evening meals that the whole family can enjoy while staying on track with wellness goals.</p> 
                                                     </div>
                                                 </div>
                                             </div>
@@ -436,37 +337,36 @@
                                 </div>
                                 <div>
                                     <div class="row g-0">
-                                        
                                         <div class="col-md-6 col-xl-3">
                                             <div class="bg-dark text-center h-100 border-md-end borders-bottom border-xl-bottom-0 border-white-opacity1">
-                                                <div class="text-white p-4 p-lg-5 seminar-detail position-relative">
-                                                    <div class="mb-1-6">
-                                                        <p class="display-25 text-secondary fw-bolder mb-0">Breakfast</p>
-                                                        <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>8:00 AM - 9:00 AM</h6>
-                                                    </div>
-                                                    <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-02.jpg" class="border-radius-10" alt="...">
-                                                    </div>
-                                                    <div>
-                                                        <h4 class="text-secondary display-lg-25">Real reason behind breakfast.</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6 col-xl-3">
-                                            <div class="bg-dark text-center h-100  border-xl-end borders-bottom border-xl-bottom-0 border-white-opacity1">
                                                 <div class="p-4 p-lg-5 seminar-detail position-relative">
                                                     <div class="mb-1-6">
                                                         <p class="display-25 text-secondary fw-bolder mb-0">Exercise</p>
                                                         <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>6:00 AM - 7:00 AM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-01.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-01.jpg" class="border-radius-10" alt="Outdoor walking">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Sports nutrition summit</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Outdoor Movement</h4>
+                                                        <p class="mb-0 text-white">Enjoy a guided outdoor session focused on walking, stretching, and fresh-air recovery.</p> 
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6 col-xl-3">
+                                            <div class="bg-dark text-center h-100 border-xl-end borders-bottom border-xl-bottom-0 border-white-opacity1">
+                                                <div class="text-white p-4 p-lg-5 seminar-detail position-relative">
+                                                    <div class="mb-1-6">
+                                                        <p class="display-25 text-secondary fw-bolder mb-0">Breakfast</p>
+                                                        <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>8:00 AM - 9:00 AM</h6>
+                                                    </div>
+                                                    <div class="mb-1-6">
+                                                        <img src="public/img/content/seminar-02.jpg" class="border-radius-10" alt="Brunch ideas">
+                                                    </div>
+                                                    <div>
+                                                        <h4 class="text-secondary display-lg-25">Balanced Brunch Ideas</h4>
+                                                        <p class="mb-0 text-white">Discover brunch recipes that blend healthy ingredients with satisfying flavor for the weekend.</p> 
                                                     </div>
                                                 </div>
                                             </div>
@@ -475,15 +375,15 @@
                                             <div class="bg-dark text-center h-100 border-md-end border-white-opacity1 borders-bottom border-md-bottom-0">
                                                 <div class="text-white p-4 p-lg-5 seminar-detail position-relative">
                                                     <div class="mb-1-6">
-                                                        <p class="display-25 text-secondary fw-bolder mb-0">Dinner</p>
-                                                        <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>07:00 PM - 8:00 PM</h6>
+                                                        <p class="display-25 text-secondary fw-bolder mb-0">Diet</p>
+                                                        <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>12:00 PM - 1:00 PM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-04.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-03.jpg" class="border-radius-10" alt="Recovery nutrition">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Easy ways to facilitate exercise</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Nutrition for Recovery</h4>
+                                                        <p class="mb-0 text-white">Learn the best foods to support recovery after a week of activity and prepare for the next week.</p> 
                                                     </div>
                                                 </div>
                                             </div>
@@ -492,20 +392,91 @@
                                             <div class="bg-dark text-center h-100">
                                                 <div class="text-white p-4 p-lg-5 seminar-detail position-relative">
                                                     <div class="mb-1-6">
-                                                        <p class="display-25 text-secondary fw-bolder mb-0">Diet</p>
-                                                        <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>12:00 PM - 1:00 PM</h6>
+                                                        <p class="display-25 text-secondary fw-bolder mb-0">Dinner</p>
+                                                        <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>07:00 PM - 8:00 PM</h6>
                                                     </div>
                                                     <div class="mb-1-6">
-                                                        <img src="public/img/content/seminar-03.jpg" class="border-radius-10" alt="...">
+                                                        <img src="public/img/content/seminar-04.jpg" class="border-radius-10" alt="Rest day dinner">
                                                     </div>
                                                     <div>
-                                                        <h4 class="text-secondary display-lg-25">Diet for pregnant women</h4>
-                                                        <p class="mb-0 text-white">Find an interest in digital health and health activities that will help you take action toward improving your health.</p> 
+                                                        <h4 class="text-secondary display-lg-25">Rest Day Dinner Planning</h4>
+                                                        <p class="mb-0 text-white">Create nourishing dinners that support recovery, relaxation, and gentle digestion on rest days.</p> 
                                                     </div>
                                                 </div>
                                             </div>
                                         </div>
-                                        
+                                    </div>  
+                                </div>
+                                <div>
+                                    <div class="row g-0">
+                                        <div class="col-md-6 col-xl-3">
+                                            <div class="bg-dark text-center h-100 border-md-end borders-bottom border-xl-bottom-0 border-white-opacity1">
+                                                <div class="p-4 p-lg-5 seminar-detail position-relative">
+                                                    <div class="mb-1-6">
+                                                        <p class="display-25 text-secondary fw-bolder mb-0">Exercise</p>
+                                                        <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>6:00 AM - 7:00 AM</h6>
+                                                    </div>
+                                                    <div class="mb-1-6">
+                                                        <img src="public/img/content/seminar-01.jpg" class="border-radius-10" alt="Outdoor walking">
+                                                    </div>
+                                                    <div>
+                                                        <h4 class="text-secondary display-lg-25">Outdoor Movement</h4>
+                                                        <p class="mb-0 text-white">Enjoy a guided outdoor session focused on walking, stretching, and fresh-air recovery.</p> 
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6 col-xl-3">
+                                            <div class="bg-dark text-center h-100 border-xl-end borders-bottom border-xl-bottom-0 border-white-opacity1">
+                                                <div class="text-white p-4 p-lg-5 seminar-detail position-relative">
+                                                    <div class="mb-1-6">
+                                                        <p class="display-25 text-secondary fw-bolder mb-0">Breakfast</p>
+                                                        <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>8:00 AM - 9:00 AM</h6>
+                                                    </div>
+                                                    <div class="mb-1-6">
+                                                        <img src="public/img/content/seminar-02.jpg" class="border-radius-10" alt="Brunch ideas">
+                                                    </div>
+                                                    <div>
+                                                        <h4 class="text-secondary display-lg-25">Balanced Brunch Ideas</h4>
+                                                        <p class="mb-0 text-white">Discover brunch recipes that blend healthy ingredients with satisfying flavor for the weekend.</p> 
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6 col-xl-3">
+                                            <div class="bg-dark text-center h-100 border-md-end border-white-opacity1 borders-bottom border-md-bottom-0">
+                                                <div class="text-white p-4 p-lg-5 seminar-detail position-relative">
+                                                    <div class="mb-1-6">
+                                                        <p class="display-25 text-secondary fw-bolder mb-0">Diet</p>
+                                                        <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>12:00 PM - 1:00 PM</h6>
+                                                    </div>
+                                                    <div class="mb-1-6">
+                                                        <img src="public/img/content/seminar-03.jpg" class="border-radius-10" alt="Recovery nutrition">
+                                                    </div>
+                                                    <div>
+                                                        <h4 class="text-secondary display-lg-25">Nutrition for Recovery</h4>
+                                                        <p class="mb-0 text-white">Learn the best foods to support recovery after a week of activity and prepare for the next week.</p> 
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6 col-xl-3">
+                                            <div class="bg-dark text-center h-100">
+                                                <div class="text-white p-4 p-lg-5 seminar-detail position-relative">
+                                                    <div class="mb-1-6">
+                                                        <p class="display-25 text-secondary fw-bolder mb-0">Dinner</p>
+                                                        <h6 class="font-weight-500 text-white"><i class="far fa-clock me-2 display-30"></i>07:00 PM - 8:00 PM</h6>
+                                                    </div>
+                                                    <div class="mb-1-6">
+                                                        <img src="public/img/content/seminar-04.jpg" class="border-radius-10" alt="Rest day dinner">
+                                                    </div>
+                                                    <div>
+                                                        <h4 class="text-secondary display-lg-25">Rest Day Dinner Planning</h4>
+                                                        <p class="mb-0 text-white">Create nourishing dinners that support recovery, relaxation, and gentle digestion on rest days.</p> 
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
                                     </div>  
                                 </div>
                             </div>
@@ -514,7 +485,7 @@
                 </div>
             </div>
         </section>
-		<!-- APPOINTMENT FORM
+        <!-- APPOINTMENT FORM
         ================================================== -->
         <section>
             <div class="container">
@@ -616,7 +587,7 @@
                                                 <div class="form-group">
                                                     <div class="quform-captcha">
                                                         <div class="quform-captcha-inner">
-                                                            <img src="public/quform/images/captcha/courier-new-light.png" alt="...">
+                                                            <img src="public/quform/images/captcha/courier-new-light.png" alt="captcha">
                                                         </div>
                                                     </div>
                                                 </div>
@@ -637,12 +608,12 @@
                                 </div>
                             </form>
                             <div class="position-absolute end-0 bottom-0 opacity2">
-                                <img src="public/img/content/testimonial-bg.png" alt="...">
+                                <img src="public/img/content/testimonial-bg.png" alt="decorative image">
                             </div>
                         </div>
                     </div>
                 </div>
-                <img src="public/img/content/animation2.png" class="position-absolute bottom-5 left-0 ani-top-bottom d-none d-lg-block" alt="...">
+                <img src="public/img/content/animation2.png" class="position-absolute bottom-5 left-0 ani-top-bottom d-none d-lg-block" alt="animation graphic">
             </div>
             <div class="bg-primary p-3 rounded-circle position-absolute top-5 right-10 z-index-3 ani-top-bottom d-none d-lg-block"></div>
             

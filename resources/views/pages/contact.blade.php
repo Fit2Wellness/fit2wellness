@@ -12,8 +12,8 @@
                         <h1>Contact Us</h1>
                         <div class="breadcrumb">
                             <ul>
-                                <li><a href="index.html">Home</a></li>
-                                <li><a href="#!">Contact Us</a></li>
+                                <li><a href="{{ route('home') }}">Home</a></li>
+                                <li><a href="{{ route('contact') }}">Contact Us</a></li>
                             </ul>
                         </div>
                     </div>
@@ -44,7 +44,6 @@
                                 <div class="flex-grow-1 ms-4">
                                     <h3 class="h5 text-white">Phone Number</h3>
                                     <span class="text-white d-block mb-1">+91 8667200540</span>
-                                    <span class="text-white">(+91) 8667200540</span>
                                 </div>
                             </div>
                             <div class="d-flex mb-4 pb-3 border-bottom border-color-light-white">
@@ -53,8 +52,7 @@
                                 </div>
                                 <div class="flex-grow-1 ms-4">
                                     <h3 class="h5 text-white">Email Address</h3>
-                                    <span class="text-white d-block mb-1">info@fit2wellness.in</span>
-                                    <span class="text-white">contact@fit2wellness.in</span>
+                                    <span class="text-white d-block mb-1">support@fit2wellness.in</span>
                                 </div>
                             </div>
                             <div class="d-flex mb-4 pb-3 border-bottom border-color-light-white">
@@ -145,20 +143,10 @@
                                         <!-- End Textarea element -->
 
                                         <!-- Begin Captcha element -->
+                                        <!-- Google reCAPTCHA -->
                                         <div class="col-md-12">
-                                            <div class="quform-element">
-                                                <div class="form-group">
-                                                    <div class="quform-input">
-                                                        <input class="form-control" id="type_the_word" type="text" name="type_the_word" placeholder="Type the below word" />
-                                                    </div>
-                                                </div>
-                                                <div class="form-group">
-                                                    <div class="quform-captcha">
-                                                        <div class="quform-captcha-inner">
-                                                            <img src="quform/images/captcha/courier-new-light.png" alt="...">
-                                                        </div>
-                                                    </div>
-                                                </div>
+                                            <div class="quform-element form-group">
+                                                <div class="g-recaptcha" data-sitekey="YOUR_GOOGLE_RECAPTCHA_SITE_KEY"></div>
                                             </div>
                                         </div>
                                         <!-- End Captcha element -->
@@ -182,5 +170,5 @@
 
         </section>    
         <iframe class="map-h520" id="gmap_canvas" src="https://www.google.com/maps/embed?pb=!1m27!1m12!1m3!1d125312.86400404194!2d76.8430383108629!3d11.036601066331135!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m12!3e6!4m4!1s0x3ba859a0f3ec67b5%3A0xf8099dcd775088c8!3m2!1d11.036612199999999!2d76.9254402!4m5!1s0x3ba859a0f3ec67b5%3A0xf8099dcd775088c8!2sNo%20101%2C%20A-1%2C%20Mgr%20Nagar%2C%20Edayarpalayam%2C%20Coimbatore%2C%20Tamil%20Nadu%20641025!3m2!1d11.036612199999999!2d76.9254402!5e0!3m2!1sen!2sin!4v1761273992736!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        <!--<iframe class="map-h520" id="gmap_canvas" src="https://maps.google.com/maps?q=london&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>-->
+        <!--<iframe class="map-h520" id="gmap_canvas" src="https://maps.google.com/maps?q=london&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>-->           
 @endsection

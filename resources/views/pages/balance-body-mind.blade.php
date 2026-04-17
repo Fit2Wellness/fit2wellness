@@ -12,8 +12,8 @@
                         <h1>Balance Body & Mind</h1>
                         <div class="breadcrumb">
                             <ul>
-                                <li><a href="{{route('home')}}">Home</a></li>
-                                <li><a href="#!">Balance Body & Mind</a></li>
+                                <li><a href="{{ route('home') }}">Home</a></li>
+                                <li><a href="{{ route('balance-body-mind') }}">Balance Body & Mind</a></li>
                             </ul>
                         </div>
                     </div>
@@ -23,7 +23,7 @@
             <div class="bg-secondary p-1-6 d-lg-block rounded-circle position-absolute top-25 right-25 ani-top-bottom d-none z-index-3"></div>
             <div class="bg-white p-2 d-sm-inline-block rounded-circle position-absolute top-40 left-25 ani-left-right d-none z-index-3"></div>
         </section>
-		<!-- BALANCE BODY & MIND
+        <!-- BALANCE BODY & MIND
         ================================================== -->
         <section>
             <div class="container">
@@ -36,41 +36,41 @@
                                 <h3 class="display-29 display-sm-26 display-lg-23 mb-0">How To Balance Body And Mind</h3>
                             </div>
                             <p class="w-95">
-                                Maintaining equilibrium in mind and body sit amet consectetur adipiscing elit.Quas veritatis ducimus rerum are free and dignified in their own right!Consequences of the incident and ducimus magnam are the reasons why obcaecati were omitted.Adipiscing elit, ipsum dolor sit amet consecteturLaudantium asperiores eos obcaecati sed, corporis placeat quasi pariatur id, est iure, minus quibusdam!True laudantium facilitation.
+                                Achieving balance between body and mind is essential for overall wellness. It involves nurturing physical health through proper nutrition, exercise, and rest, while also cultivating mental clarity through mindfulness and stress management. By integrating these practices, you can enhance your energy levels, reduce stress, and improve your quality of life.
                             </p>
                             <p class="w-95">
-                                Nullam dictum felis eu pretium integer tincidunt cras dapibus. Nullam dictum felisAenean vulputate eleifend tellus vivamus elementum semper.leo ligula porttitor eu consequat aenean leo.
+                                Our approach focuses on holistic strategies that promote harmony between your physical and mental states. This includes personalized nutrition plans, regular physical activity, and techniques to foster mental resilience, ensuring you feel balanced and empowered in daily life.
                             </p>
                             <div>
                                 <h3 class="h4 mb-3">Our Strategies</h3>
-                                <p class="w-95 mb-5">The study of how food's nutrients and other substances interact with one another in relation to an organism's health, disease, growth, and maintenance is known as nutrition.Consumption, absorption, assimilation, biosynthesis, catabolism, and elimination are all included. </p>
+                                <p class="w-95 mb-5">Nutrition plays a key role in balancing body and mind by providing the essential nutrients needed for brain function and physical vitality. We emphasize whole foods, mindful eating, and tailored plans to support your unique needs.</p>
                                 <div class="row mt-n1-9 mb-1-6">
                                     <div class="col-sm-4 mt-1-9">
                                         <div class="text-center">
                                             <img src="public/img/icons/icon-06.png" class="mb-3 bg-primary p-3 border-radius-10" alt="...">
                                             <h4 class="display-29 display-md-28 mb-3">Regular Exercise</h4>
-                                            <p class="mb-0">Physician Herman Boerhaave modeled the digestive process.</p>
+                                            <p class="mb-0">Incorporate daily physical activity to boost endorphins, improve mood, and strengthen the body-mind connection.</p>
                                         </div>
                                     </div>
                                     <div class="col-sm-4 mt-1-9">
                                         <div class="text-center">
                                             <img src="public/img/icons/icon-05.png" class="mb-3 bg-primary p-3 border-radius-10" alt="...">
                                             <h4 class="display-29 display-md-28 mb-3">Meditation</h4>
-                                            <p class="mb-0">Physician Herman Boerhaave modeled the digestive process.</p>
+                                            <p class="mb-0">Practice mindfulness meditation to reduce stress, enhance focus, and promote mental clarity.</p>
                                         </div>
                                     </div>
                                     <div class="col-sm-4 mt-1-9">
                                         <div class="text-center">
                                             <img src="public/img/icons/icon-08.png" class="mb-3 bg-primary p-3 border-radius-10" alt="...">
                                             <h4 class="display-29 display-md-28 mb-3">Do More Yoga</h4>
-                                            <p class="mb-0">Physician Herman Boerhaave modeled the digestive process.</p>
+                                            <p class="mb-0">Engage in yoga to improve flexibility, balance, and inner peace through breath and movement.</p>
                                         </div>
                                     </div>
                                 </div>
                             </div>
                             <div class="row align-items-xl-center">
                                 <h3>Key Benefits</h3>
-                                <p>The study of how food's nutrients and other substances interact with one another in relation to an organism's health, disease, growth, and maintenance is known as nutrition.</p>
+                                <p>Balancing body and mind through nutrition and wellness practices leads to improved health outcomes, including better mental health, sustained energy, and overall vitality.</p>
                                 <div class="col-md-6 mb-1-6 mb-md-0">
                                     <div>
                                        <img src="public/img/content/balance-body-mind.jpg" class="border-radius-10" alt="..."> 
@@ -78,11 +78,11 @@
                                     <div class="px-md-4 py-4">
                                         <ul class="list-style2 mb-0">
                                             <h3 class="h4 mb-3">About Mind</h3>
-                                            <li>Nutritional assessment</li>
-                                            <li>Meal planning and analysis</li>
-                                            <li>Physical activities</li>
-                                            <li>Client monitoring in real-time</li>
-                                            <li>Weight assessment</li>
+                                            <li>Enhanced mental clarity</li>
+                                            <li>Reduced stress and anxiety</li>
+                                            <li>Improved focus and concentration</li>
+                                            <li>Better emotional regulation</li>
+                                            <li>Increased mindfulness</li>
                                         </ul>
                                     </div>
                                 </div>
@@ -93,11 +93,11 @@
                                     <div class="px-md-4 py-4">
                                         <ul class="list-style2 mb-0">
                                             <h3 class="h4 mb-3">About Body</h3>
-                                            <li>Negative Eating Habits</li>
-                                            <li>Stress and worry</li>
-                                            <li>Weight assessment</li>
-                                            <li>Digestive Issues</li>
-                                            <li>Physical activities</li>
+                                            <li>Boosted physical energy</li>
+                                            <li>Improved digestion and metabolism</li>
+                                            <li>Strengthened immune system</li>
+                                            <li>Better sleep quality</li>
+                                            <li>Enhanced muscle tone and flexibility</li>
                                         </ul>
                                     </div>
                                 </div>
@@ -133,7 +133,7 @@
                                         </div>
                                         <div class="flex-grow-1 ms-3">
                                             <h6 class="mb-1">Email Address</h6>
-                                            <p class="mb-0">info@fit2wellness.in</p>
+                                            <p class="mb-0">support@fit2wellness.in</p>
                                         </div>
                                     </div>
                                     <div class="d-flex align-items-center mb-4">
@@ -183,7 +183,7 @@
                                         <h4 class="mb-3 text-white">How Can We Help?</h4>
                                         <ul class="text-center list-unstyled mb-0">
                                             <li class="text-white mb-2"><i class="fa fa-phone small text-white me-2"></i><a href="#!" class="text-white">(+91) 8667200540</a></li>
-                                            <li class="text-white"><i class="fa fa-envelope-open small text-white me-2"></i><a href="#!" class="text-white">vickyraghav794@gmail.com</a></li>
+                                            <li class="text-white"><i class="fa fa-envelope-open small text-white me-2"></i><a href="#!" class="text-white">support@fit2wellness.in</a></li>
                                         </ul>
                                     </div>
                                 </div>
