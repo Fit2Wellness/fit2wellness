@@ -1,0 +1,43 @@
+# Dependency folders
+/vendor/
+/node_modules/
+
+# Build / distribution
+/dist/
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# Java / Maven
+*.class
+*.jar
+/target/
+
+# Python
+*.py[cod]
+
+# IDEs
+.idea/
+
+# Test reports
+TEST*.xml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Applications / binaries
+*.app
+*.exe
+*.war
+
+# Media (optional – only if not needed in repo)
+*.mp4
+*.tiff
+*.avi
+*.flv
+*.mov
+*.wmv
