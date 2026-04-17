@@ -107,8 +107,8 @@
                     </div>
                 </div> 
             </div>
-             <div class="p-3 bg-secondary position-absolute rounded-circle top-10 right-5 ani-left-right d-none d-md-block"></div>
-             <div class="p-5 bg-primary position-absolute rounded-circle bottom-5 left-5 ani-left-right d-none d-lg-block"></div>           
+             <div class="p-3 bg-secondary position-absolute rounded-circle top-10 right-5 ani-left-right d-none d-md-none"></div>
+             <div class="p-5 bg-primary position-absolute rounded-circle bottom-5 left-5 ani-left-right d-none d-lg-none"></div>           
         </section>
         <!-- SERVICE
         ================================================== -->
