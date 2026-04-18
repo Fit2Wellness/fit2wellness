@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\AppointmentController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -58,9 +59,8 @@ Route::get('/contact', function () {
     return view('pages.contact');
 })->name('contact');
 
-Route::get('/appointment', function () {
-    return view('pages.appointment');
-})->name('appointment');
+Route::get('/appointment', [AppointmentController::class, 'create'])->name('appointment');
+Route::post('/appointment', [AppointmentController::class, 'store'])->name('appointment.submit');
 
 Route::get('/faq', function () {
     return view('pages.faq');

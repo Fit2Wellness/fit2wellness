@@ -19,8 +19,26 @@
 <!-- Form Scripts JS -->
 <script src="{{ asset('public/quform/js/scripts.js') }}"></script>
 
+<!-- Google reCAPTCHA Enterprise -->
+<script src="https://www.google.com/recaptcha/enterprise.js?render=6Le4srwsAAAAAPrjRjc8TTEwvz7Peik-UEgAaS_K"></script>
+<script>
+  function onAppointmentSubmit(token) {
+    const form = document.getElementById('appointment-form');
+
+    if (!form) {
+      return;
+    }
+
+    if (!form.checkValidity()) {
+      form.classList.add('was-validated');
+      return;
+    }
+
+    form.submit();
+  }
+</script>
+
 <!-- Google tag (gtag.js) -->
- <script src="https://www.google.com/recaptcha/api.js" async defer></script> 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0M7C7Y16PD"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
