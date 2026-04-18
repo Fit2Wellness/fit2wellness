@@ -209,7 +209,14 @@
             </div>
 
         </section>    
-        <iframe class="map-h520" id="gmap_canvas" src="https://www.google.com/maps/embed?pb=!1m27!1m12!1m3!1d125312.86400404194!2d76.8430383108629!3d11.036601066331135!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m12!3e6!4m4!1s0x3ba859a0f3ec67b5%3A0xf8099dcd775088c8!3m2!1d11.036612199999999!2d76.9254402!4m5!1s0x3ba859a0f3ec67b5%3A0xf8099dcd775088c8!2sNo%20101%2C%20A-1%2C%20Mgr%20Nagar%2C%20Edayarpalayam%2C%20Coimbatore%2C%20Tamil%20Nadu%20641025!3m2!1d11.036612199999999!2d76.9254402!5e0!3m2!1sen!2sin!4v1761273992736!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe 
+            src="https://www.google.com/maps?q=No%20101,%20A-1,%20Mgr%20Nagar,%20Edayarpalayam,%20Coimbatore,%20Tamil%20Nadu%20641025&output=embed"
+            width="100%" 
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
         <!--<iframe class="map-h520" id="gmap_canvas" src="https://maps.google.com/maps?q=london&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>-->     
     <script>
     (() => {
