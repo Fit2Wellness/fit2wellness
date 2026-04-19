@@ -20,7 +20,7 @@
 <script src="{{ asset('public/quform/js/scripts.js') }}"></script>
 
 <!-- Google reCAPTCHA Enterprise -->
-<script src="https://www.google.com/recaptcha/enterprise.js?render=6Le4srwsAAAAAPrjRjc8TTEwvz7Peik-UEgAaS_K"></script>
+<script src="https://www.google.com/recaptcha/enterprise.js?render=6Lc_Dr4sAAAAAN2sJPLq2ZLbAJgvzJBp6rFudpDX"></script>
 <script>
   function onAppointmentSubmit(token) {
     const form = document.getElementById('appointment-form');

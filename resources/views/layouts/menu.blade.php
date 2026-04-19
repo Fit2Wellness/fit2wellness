@@ -1,12 +1,90 @@
 <nav class="navbar navbar-expand-lg navbar-light p-0">
-                                
-                                <div class="navbar-toggler bg-secondary"></div>
 
-                                <!-- start menu area -->
-                                <ul class="navbar-nav me-auto" id="nav" style="display: none;">
-                                    <li><a href="{{ route('home') }}">Home</a></li>
-									<li><a href="{{ route('about-us') }}">About Us</a></li>
-                                    <!--<li><a href="#!">Pages</a>
+    <div class="navbar-toggler bg-secondary"></div>
+
+    <!-- start menu area -->
+    <ul class="navbar-nav me-auto" id="nav" style="display: none;">
+
+        <li class="{{ request()->routeIs('home') ? 'active' : '' }}">
+            <a href="{{ route('home') }}">Home</a>
+        </li>
+
+        <li class="{{ request()->routeIs('about-us') ? 'active' : '' }}">
+            <a href="{{ route('about-us') }}">About Us</a>
+        </li>
+
+        <!-- Services Dropdown -->
+        <li class="{{ request()->routeIs([
+            'our-services',
+            'balance-body-mind',
+            'personalized-nutrition',
+            'fitness-performance',
+            'healthy-daily-life',
+            'support-motivation',
+            'weight-loss-programs'
+        ]) ? 'active' : '' }}">
+
+            <a href="#!">Services</a>
+            <ul>
+                <li class="{{ request()->routeIs('our-services') ? 'active' : '' }}">
+                    <a href="{{ route('our-services') }}">Our Services</a>
+                </li>
+
+                <li class="{{ request()->routeIs('balance-body-mind') ? 'active' : '' }}">
+                    <a href="{{ route('balance-body-mind') }}">Balance Body & Mind</a>
+                </li>
+
+                <li class="{{ request()->routeIs('personalized-nutrition') ? 'active' : '' }}">
+                    <a href="{{ route('personalized-nutrition') }}">Personalized Nutrition</a>
+                </li>
+
+                <li class="{{ request()->routeIs('fitness-performance') ? 'active' : '' }}">
+                    <a href="{{ route('fitness-performance') }}">Fitness & Performance</a>
+                </li>
+
+                <li class="{{ request()->routeIs('healthy-daily-life') ? 'active' : '' }}">
+                    <a href="{{ route('healthy-daily-life') }}">Healthy Daily Life</a>
+                </li>
+
+                <li class="{{ request()->routeIs('support-motivation') ? 'active' : '' }}">
+                    <a href="{{ route('support-motivation') }}">Support & Motivation</a>
+                </li>
+
+                <li class="{{ request()->routeIs('weight-loss-programs') ? 'active' : '' }}">
+                    <a href="{{ route('weight-loss-programs') }}">Weight Loss Programs</a>
+                </li>
+            </ul>
+        </li>
+
+        <li class="{{ request()->routeIs('our-portfolio') ? 'active' : '' }}">
+            <a href="{{ route('our-portfolio') }}">Gallery</a>
+        </li>
+
+        <li class="{{ request()->routeIs('seminar-schedule') ? 'active' : '' }}">
+            <a href="{{ route('seminar-schedule') }}">Seminar Schedule</a>
+        </li>
+
+        <li class="{{ request()->routeIs('meal-plans') ? 'active' : '' }}">
+            <a href="{{ route('meal-plans') }}">Meal Plans</a>
+        </li>
+
+        <li class="{{ request()->routeIs('contact') ? 'active' : '' }}">
+            <a href="{{ route('contact') }}">Contact</a>
+        </li>
+
+    </ul>
+    <!-- end menu area -->
+
+    <!-- start attribute navigation -->
+    <div class="attr-nav align-items-lg-center ms-auto">
+        <ul>
+            <li class="d-none d-xl-inline-block">
+                <a href="{{ route('appointment') }}"
+                   class="butn white-hover sm {{ request()->routeIs('appointment') ? 'active' : '' }}">
+                   Appointment
+                </a>
+            </li>
+            <!--<li><a href="#!">Pages</a>
                                         <ul>
                                             <li><a href="about-us.html">About Us</a></li>
                                             <li><a href="our-history.html">Our History</a></li>
@@ -30,18 +108,7 @@
                                             </li>
                                         </ul>
                                     </li>-->
-                                    <li><a href="#!">Services</a>
-                                        <ul>
-                                            <li><a href="{{ route('our-services') }}">Our Services</a></li>
-                                            <li><a href="{{ route('balance-body-mind') }}">Balance Body & Mind</a></li>
-                                            <li><a href="{{ route('personalized-nutrition') }}">Personalized Nutrition</a></li>
-                                            <li><a href="{{ route('fitness-performance') }}">Fitness & Performance</a></li>
-                                            <li><a href="{{ route('healthy-daily-life') }}">Healthy Daily Life</a></li>
-                                            <li><a href="{{ route('support-motivation') }}">Support & Motivation</a></li>
-                                            <li><a href="{{ route('weight-loss-programs') }}">Weight Loss Programs</a></li>
-                                        </ul>
-                                    </li>
-									<li><a href="{{ route('our-portfolio') }}">Gallery</a></li>
+									
                                     <!--<li><a href="#!">Portfolio</a>
                                         <ul>
                                             <li><a href="our-portfolio.html">Our Portfolio</a></li>
@@ -102,20 +169,10 @@
                                                 </ul>
                                             </li>
                                         </ul>
-                                    </li>-->
-									<!--<li><a href="{{ route('success-story') }}">Testimonials</a></li>-->
-									<li><a href="{{ route('seminar-schedule') }}">Seminar Schedule</a></li>
-									<li><a href="{{ route('meal-plans') }}">Meal Plans</a></li>
-                                    <li><a href="{{ route('contact') }}">Contact</a></li>
-                                </ul>
-                                <!-- end menu area -->
-
-                                <!-- start attribute navigation -->
-                                <div class="attr-nav align-items-lg-center ms-auto">
-                                    <ul>
-                                        <li class="d-none d-xl-inline-block"><a href="{{ route('appointment') }}" class="butn white-hover sm">Appiontment</a></li>
-                                    </ul>
-                                </div>
+                                    </li>
+                                    <li><a href="{{ route('success-story') }}">Testimonials</a></li>-->
+                                        </ul>
+                                    </div>
                                 <!-- end attribute navigation -->
                             </nav>
                         </div>

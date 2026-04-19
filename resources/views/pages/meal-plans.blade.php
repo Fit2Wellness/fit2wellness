@@ -52,7 +52,7 @@
                                     <div class="animated custom-bar progress-bar slideInLeft bg-primary" style="width:95%" aria-valuemax="100" aria-valuemin="0" aria-valuenow="10" role="progressbar"></div>
                                 </div>
                             </div>
-                            <a href="about-us.html" class="butn secondary">Read More</a>
+                            <a href="{{ route('about-us') }}" class="butn secondary">Read More</a>
                         </div>
                     </div>
                     <div class="col-lg-6 order-1 order-lg-2 mt-1-6">

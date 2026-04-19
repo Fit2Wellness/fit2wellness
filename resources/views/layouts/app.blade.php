@@ -5,6 +5,7 @@
     <meta name="author" content="@yield('author', 'Fit2Wellness')" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="google-site-verification" content="googleb36725297da3b72b" />
     <meta name="keywords" content="@yield('keywords', 'nutrition, wellness, diet, fitness, meal plans, health, weight loss, personalized nutrition, Coimbatore')" />
     <meta name="description" content="@yield('description', 'Fit2Wellness is a nutrition and wellness center established in 2025, offering personalized nutrition plans, fitness guidance, and healthy lifestyle support for optimal health.')" />
     <meta property="og:title" content="@yield('og_title', 'Fit2Wellness - Nutrition and Wellness Center')" />
@@ -32,6 +33,11 @@
 
     <!-- Theme Core CSS -->
     <link rel="stylesheet" href="{{ asset('public/css/styles.css') }}">
+    <style>
+        .grecaptcha-badge {
+            visibility: hidden !important;
+        }
+    </style>
 </head>
 <body>
 
